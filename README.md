@@ -1,5 +1,10 @@
 # ephp template
 
+> [!WARNING]
+> **This project is deprecated and archived.**
+>
+> `ephp_template` is no longer maintained (along with `ePHP`). For running PHP 8 on the BEAM from Erlang/Elixir, see **[PinchPi](https://github.com/altenwald/pinchpi)** ([Hex](https://hex.pm/packages/pinchpi)).
+
 [![License: LGPL 2.1](https://img.shields.io/github/license/bragful/ephp_template.svg)](https://raw.githubusercontent.com/bragful/ephp_template/master/COPYING)
 [![Gitter](https://img.shields.io/gitter/room/bragful/ephp.svg)](https://gitter.im/bragful/ephp)
 [![Hex](https://img.shields.io/hexpm/v/ephp_template.svg)](https://hex.pm/packages/ephp_template)
